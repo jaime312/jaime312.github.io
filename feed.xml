@@ -1,36 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Gazapo — Retos Diarios para Redes Sociales</title>
+    <title><![CDATA[Gazapo - Daily AI Glitch Challenges (TikTok, YouTube Shorts, Reels)]]></title>
     <link>https://jaime312.github.io/</link>
-    <description>Vídeos diarios de IA con un gazapo escondido</description>
-    <language>es</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:22:21 +0000</lastBuildDate>
+    <description><![CDATA[Daily short-form video puzzles with a hidden AI mistake for TikTok, YouTube Shorts and Instagram Reels.]]></description>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 08:29:42 +0000</lastBuildDate>
     <atom:link href="https://jaime312.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title><![CDATA[One detail is wrong. Can you see it? 🤯]]></title>
+      <title><![CDATA[How fast can you catch the AI slip? ⏱️]]></title>
       <link>https://gateway.genyoga.studio/r/escaladora</link>
-      <description><![CDATA[Did you see it? 👀 Drop the exact second - today's one is a good one It's Gazapo's daily challenge 🎯 The app: 🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
+      <description><![CDATA[Watch the video: can you find the glitch? Play free on Gazapo.
+🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
 #gazapo #aiglitch #puzzle #braintest]]></description>
       <guid isPermaLink="false">gazapo-video-escaladora-2026-12-11</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://gateway.genyoga.studio/escaladora.mp4" type="video/mp4" length="10796534" />
       <media:content url="https://gateway.genyoga.studio/escaladora.mp4" type="video/mp4" medium="video" duration="10" />
-      <media:title><![CDATA[One detail is wrong. Can you see it? 🤯]]></media:title>
-      <media:description><![CDATA[Did you see it? 👀 Drop the exact second - today's one is a good one It's Gazapo's daily challenge 🎯 The app: 🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
+      <media:title><![CDATA[How fast can you catch the AI slip? ⏱️]]></media:title>
+      <media:description><![CDATA[Watch the video: can you find the glitch? Play free on Gazapo.
+🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
 #gazapo #aiglitch #puzzle #braintest]]></media:description>
     </item>
     <item>
-      <title><![CDATA[Find the glitch in 10 seconds? 👀]]></title>
+      <title><![CDATA[Do you see the glitch before everyone? 🤯]]></title>
       <link>https://gateway.genyoga.studio/r/gorrion-volador</link>
-      <description><![CDATA[No pause button needed: spot the AI slip in one go 👀 Play the full challenge on Gazapo 🎯 The app: 🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
+      <description><![CDATA[Do you see it? Tell us in the comments and play the full challenge on Gazapo.
+🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
 #gazapo #aiglitch #puzzle #braintest]]></description>
       <guid isPermaLink="false">gazapo-video-gorrion-volador-2026-12-10</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://gateway.genyoga.studio/gorrion-volador.mp4" type="video/mp4" length="3052884" />
       <media:content url="https://gateway.genyoga.studio/gorrion-volador.mp4" type="video/mp4" medium="video" duration="10" />
-      <media:title><![CDATA[Find the glitch in 10 seconds? 👀]]></media:title>
-      <media:description><![CDATA[No pause button needed: spot the AI slip in one go 👀 Play the full challenge on Gazapo 🎯 The app: 🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
+      <media:title><![CDATA[Do you see the glitch before everyone? 🤯]]></media:title>
+      <media:description><![CDATA[Do you see it? Tell us in the comments and play the full challenge on Gazapo.
+🍏 https://apps.apple.com/app/id6822689490 · 🤖 https://play.google.com/store/apps/details?id=com.gazapo.app
 #gazapo #aiglitch #puzzle #braintest]]></media:description>
     </item>
   </channel>
