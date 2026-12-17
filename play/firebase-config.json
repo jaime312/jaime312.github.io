@@ -1,0 +1,11 @@
+{
+  "_doc": "Config PUBLICA del Web app de Firebase gazapo-app (no es secreta). Generada por scripts/firebase_setup.py. El SDK obtiene el measurementId en runtime; sin Analytics activo no llegan eventos.",
+  "projectId": "gazapo-app",
+  "appId": "1:990406533689:web:24a5b1f2cc04dc7f18e3e8",
+  "storageBucket": "gazapo-app.firebasestorage.app",
+  "apiKey": "AIzaSyDJusvvHrjis0isxqefiHCV9rTWE4dtP5Y",
+  "authDomain": "gazapo-app.firebaseapp.com",
+  "messagingSenderId": "990406533689",
+  "projectNumber": "990406533689",
+  "measurementId": ""
+}
