@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gazapo · ¿Encuentras el error de la IA?</title>
+<meta name="description" content="Un vídeo al día con un error oculto de IA. Juega gratis a Gazapo en iPhone, Android o desde el navegador.">
+<meta property="og:title" content="Gazapo · ¿Encuentras el error de la IA?">
+<meta property="og:description" content="Un vídeo al día con un fallo oculto de IA. ¿En qué segundo lo ves?">
+<meta property="og:image" content="https://jaime312.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://jaime312.github.io/favicon.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(1000px 600px at 50% -10%,#2a1550 0%,#0b0817 60%,#07050e 100%);color:#f2eeff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.card{width:100%;max-width:440px;background:rgba(255,255,255,.055);border:1px solid rgba(168,85,247,.32);border-radius:24px;padding:30px 24px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+img.logo{width:84px;height:84px;border-radius:20px;box-shadow:0 10px 28px rgba(139,92,246,.45)}
+h1{font-size:28px;margin:16px 0 8px;font-weight:900;letter-spacing:-.02em}
+p{color:#c9bfe8;font-size:15px;line-height:1.5;margin:0 0 22px}
+.btns{display:flex;flex-direction:column;gap:11px}
+a.btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 18px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px;transition:transform .14s,opacity .14s}
+a.btn:hover{transform:translateY(-1px);opacity:.95}
+.play{background:linear-gradient(135deg,#8b5cf6,#ec4899);color:#fff;box-shadow:0 10px 24px rgba(236,72,153,.3)}
+.ios{background:#fff;color:#111}
+.and{background:linear-gradient(135deg,#10b981,#059669);color:#fff}
+.meta{margin-top:18px;font-size:12px;color:#8f84b8}
+</style>
+</head>
+<body>
+<main class="card">
+  <img class="logo" src="https://jaime312.github.io/icon-192.png" alt="Gazapo">
+  <h1 id="t">Gazapo</h1>
+  <p id="d">Un vídeo al día con un fallo escondido de IA. ¿Eres capaz de encontrarlo antes de que acabe?</p>
+  <div class="btns">
+    <a id="bPlay" class="btn play" href="https://jaime312.github.io/play/">▶ Jugar reto de hoy</a>
+    <a id="bIos" class="btn ios" href="https://apps.apple.com/app/id6822689490">🍎 Descargar en App Store</a>
+    <a id="bAnd" class="btn and" href="https://play.google.com/store/apps/details?id=com.gazapo.app">🤖 Descargar en Google Play</a>
+  </div>
+  <div class="meta" id="m"></div>
+</main>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var lang = (q.get('lang') || (navigator.language || 'es')).slice(0,2).toLowerCase();
+  var cid = (q.get('id') || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 16);
+  if (lang === 'en') {
+    document.documentElement.lang = 'en';
+    document.title = 'Gazapo · Can you spot the AI mistake?';
+    document.getElementById('d').textContent = 'One short video a day with a hidden AI mistake. Can you spot it before the end?';
+    document.getElementById('bPlay').textContent = '▶ Play today\'s challenge';
+    document.getElementById('bIos').textContent = '🍎 Get Gazapo on the App Store';
+    document.getElementById('bAnd').textContent = '🤖 Get Gazapo on Google Play';
+  }
+  if (cid) {
+    document.getElementById('m').textContent = (lang === 'en' ? 'Challenge #' : 'Reto #') + cid;
+  }
+})();
+</script>
+</body>
+</html>
